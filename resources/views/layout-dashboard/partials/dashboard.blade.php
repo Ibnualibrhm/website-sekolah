@@ -5,13 +5,13 @@
     <div id="schoolCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img src="{{ asset('images/Staples_High_School,_Westport,_CT.jpg') }}" class="d-block w-100" style="height:450px;object-fit:cover;" alt="School 1">
+                <img src="{{ asset('images/ag.jpg') }}" class="d-block w-100" style="height:450px;object-fit:cover;" alt="School 1">
             </div>
             <div class="carousel-item">
-                <img src="{{ asset('images/sudfvs.jpg') }}" class="d-block w-100" style="height:450px;object-fit:cover;" alt="School 2">
+                <img src="{{ asset('images/ak.jpg') }}" class="d-block w-100" style="height:450px;object-fit:cover;" alt="School 2">
             </div>
             <div class="carousel-item">
-                <img src="{{ asset('images/asd.png') }}" class="d-block w-100" style="height:450px;object-fit:cover;" alt="School 3">
+                <img src="{{ asset('images/dda.jpg') }}" class="d-block w-100" style="height:450px;object-fit:cover;" alt="School 3">
             </div>
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">

@@ -11,10 +11,10 @@ class TeacherSeeder extends Seeder
     public function run(): void
     {
         teacher::create([
-            'name' => 'Centong Masak',
+            'name' => 'Asep Fauzi',
             'NIP' => 'TCH001',
-            'subject' => 'Matematika',
-            'email' => 'centongmasak@gmail.com',
+            'subject' => 'PJOK',
+            'email' => 'asep123@gmail.com',
             'gender' => 'L',
             'phone_number' => '08123456789',
             'is_admin' => 1,
